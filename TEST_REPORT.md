@@ -25,7 +25,7 @@
 
 ## 公開サイト（GitHub Pages）での再テスト — 68 / 68 合格
 
-2026-12-22 に https://mapbytomoya.github.io/yokoze-raindrop/ に対して同じテストを実行（`node tests/e2e.mjs <URL>`、結果: [docs/test-results-pages.json](docs/test-results-pages.json)）。UI 操作可能まで 0.9〜1.8 s、地図タイル読み込み完了 2.7〜3.7 s（自宅等の固定回線、ヘッドレス Chromium）。PMTiles の HTTP Range 要求が 206 を返すことも確認。
+2026-12-22 に https://mapbytomoya.github.io/yokoze-raindrop/ に対して同じテストを実行（`node tests/e2e.mjs <URL>`、結果: [docs/test-results-pages.json](docs/test-results-pages.json)）。UI 操作可能まで 0.9〜1.8 s、地図タイル読み込み完了 2.7〜3.7 s（開発用 Mac からヘッドレス Chromium で計測）。PMTiles の HTTP Range 要求が 206 を返すことも確認。
 
 その他: `npm run check-links`（出典・ドキュメント内 13 URL）すべて HTTP 200。
 
