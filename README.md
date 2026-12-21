@@ -82,6 +82,7 @@ PYTHON=.venv/bin/python sh scripts/build_all.sh
 
 ## ドキュメント
 
+- [DATA_FLOW.md](DATA_FLOW.md) — どのデータをどう加工してどこで使っているか（図つき）
 - [DATA_SOURCES.md](DATA_SOURCES.md) — 出典・ライセンス・加工方法・精度検証
 - [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) — A/B 比較と最終デザインの理由
 - [TEST_REPORT.md](TEST_REPORT.md) — テスト結果
@@ -90,4 +91,7 @@ PYTHON=.venv/bin/python sh scripts/build_all.sh
 
 ## ライセンス
 
-このリポジトリの独自部分（コード・文章・加工データ）は [CC BY 4.0](LICENSE)。ただし `data/processed/vector/river_route.geojson` と `data/raw/osm/` は OpenStreetMap 由来のため ODbL 1.0。同梱ライブラリはそれぞれのライセンス（`vendor/`）。各データの出典表示は [DATA_SOURCES.md](DATA_SOURCES.md) を参照。
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+
+このリポジトリは **CC BY 4.0（Creative Commons 表示 4.0 国際）** で公開しています（[LICENSE](LICENSE)）。
+例外: `data/processed/vector/river_route.geojson` と `data/raw/osm/` は OpenStreetMap 由来のため ODbL 1.0、`vendor/` の同梱ライブラリは BSD-3-Clause、`data/raw/` の原データは各提供者の利用規約に従います。詳細とクレジット表記の例は [NOTICE.md](NOTICE.md)。
