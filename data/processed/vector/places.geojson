@@ -1,0 +1,620 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"name": "篠葉沢",
+"kana": "しのばざわ",
+"kind": "valley"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.07576,
+36.05053
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "影森駅",
+"kana": "かげもりえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.06839,
+35.97204
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "橋立川",
+"kana": "はしたてかわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.06673,
+35.95369
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "蒔田川",
+"kana": "まいたがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.08517,
+36.04449
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "秩父駅",
+"kana": "ちちぶえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.08605,
+35.99878
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "御花畑駅",
+"kana": "おはなばたけえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.08368,
+35.99236
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "西武秩父駅",
+"kana": "せいぶちちぶえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.08302,
+35.99015
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "皆野駅",
+"kana": "みなのえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09401,
+36.0686
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "荒川",
+"kana": "あらかわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09255,
+36.03827
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "大野原駅",
+"kana": "おおのはらえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09406,
+36.01865
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "姿の池",
+"kana": "すがたのいけ",
+"kind": "lake"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09203,
+35.98944
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "武甲山",
+"kana": "ぶこうざん",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09778,
+35.95162
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "小持山",
+"kana": "こもちやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09575,
+35.93535
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "和銅黒谷駅",
+"kana": "わどうくろやえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.10169,
+36.04675
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "横瀬川",
+"kana": "よこぜがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.10557,
+35.9894
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "横瀬駅",
+"kana": "よこぜえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.09813,
+35.98475
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "簑山",
+"kana": "みのやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.11299,
+36.05723
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "横瀬町",
+"kana": "よこぜまち",
+"kind": "municipality"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.11279,
+35.99776
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "生川",
+"kana": "うぶがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.11929,
+35.9539
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "定峰川",
+"kana": "さだみねがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.12274,
+36.02499
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "秩父市",
+"kana": "ちちぶし",
+"kind": "municipality"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.12226,
+36.00311
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "曽沢",
+"kana": "そざわ",
+"kind": "valley"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.12679,
+35.99233
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "小島沢川",
+"kana": "こじまさわがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.12085,
+35.966
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "武川岳",
+"kana": "たけかわだけ",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.13023,
+35.93691
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "皆野町",
+"kana": "みなのまち",
+"kind": "municipality"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.13303,
+36.06136
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "三沢川",
+"kana": "みさわがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.13172,
+36.05909
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "芦ヶ久保駅",
+"kana": "あしがくぼえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.13607,
+35.9764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "二子山",
+"kana": "ふたごやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.13804,
+35.96194
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "牛喰沢",
+"kana": "うしばみざわ",
+"kind": "valley"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.14631,
+35.94812
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "大霧山",
+"kana": "おおぎりやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.15621,
+36.03443
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "丸山",
+"kana": "まるやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.15962,
+35.98866
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "飯能市",
+"kana": "はんのうし",
+"kind": "municipality"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.17351,
+35.93256
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "大内沢川",
+"kana": "おおうちさわがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.18299,
+36.06728
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "東秩父村",
+"kana": "ひがしちちぶむら",
+"kind": "municipality"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.18134,
+36.0529
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "観音山",
+"kana": "かんのんやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.1834,
+36.04787
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "槻川",
+"kana": "つきがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.17798,
+36.04654
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "正丸駅",
+"kana": "しょうまるえき",
+"kind": "station"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.18146,
+35.93833
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "笠山",
+"kana": "かさやま",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.18987,
+36.01851
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "堂平山",
+"kana": "どうだいらさん",
+"kind": "mountain"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.19004,
+36.00579
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "外川",
+"kana": "そとがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.19511,
+35.97923
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"name": "北川",
+"kana": "きたがわ",
+"kind": "river"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+139.1962,
+35.94446
+]
+}
+}
+]
+}

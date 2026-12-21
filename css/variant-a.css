@@ -1,0 +1,24 @@
+/* Variant A: Scientific Atlas — 左に地図帳の「紙面」、右に地図。情報を常に見せる調査向けレイアウト */
+:root { --col: 392px; --mh: 132px; }
+#map { left: var(--col); border-left: 1px solid var(--ink); }
+.masthead { position: fixed; top: 0; left: 0; width: var(--col); height: var(--mh); padding: var(--s4) var(--s5) 0; background: var(--paper); z-index: 5; border-bottom: 1px solid var(--ink); }
+.wordmark { font-size: 1.55rem; }
+.modes { position: absolute; bottom: 0; left: var(--s5); }
+.panel { position: fixed; top: var(--mh); bottom: 0; left: 0; width: var(--col); overflow-y: auto; background: var(--paper); z-index: 4; padding: var(--s4) var(--s5) 64px; }
+.panel-toggle { display: none; }
+.sec { padding-bottom: var(--s4); margin-bottom: var(--s4); border-bottom: 1px solid var(--rule); }
+.sec:last-child { border-bottom: 0; }
+body[data-mode="journey"] .inspect { display: none; }
+.credits { left: calc(var(--col) + var(--s3)); top: var(--s3); }
+.j-title { font-size: 1.35rem; }
+@media (max-width: 759px) {
+  :root { --mh: 104px; }
+  #map { left: 0; top: var(--mh); bottom: 52vh; border-left: 0; border-bottom: 1px solid var(--ink); }
+  .masthead { width: 100%; padding: var(--s3) var(--s4) 0; }
+  .wordmark { font-size: 1.25rem; }
+  .wm-en { display: none; }
+  .modes { left: var(--s4); }
+  .panel { top: auto; height: 52vh; width: 100%; padding: var(--s3) var(--s4) 48px; }
+  .credits { left: auto; right: var(--s2); top: auto; bottom: calc(52vh + 6px); }
+  .lede { display: none; }
+}

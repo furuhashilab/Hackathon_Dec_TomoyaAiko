@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-21T16:20:17.674Z",
+ "base": "http://localhost:8080/",
+ "failed": 0,
+ "results": [
+  {
+   "ctx": "index.html@pc",
+   "name": "UI ready (ms)",
+   "ok": true,
+   "detail": "638"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "map tiles loaded (ms)",
+   "ok": true,
+   "detail": "2624"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "climate mesh loaded (cells)",
+   "ok": true,
+   "detail": "1521"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "climate layer rendered",
+   "ok": true,
+   "detail": "881"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "legend rows",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "3D terrain on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "terrain elevation at 武甲山 > 1000 m (×1.3 exaggeration)",
+   "ok": true,
+   "detail": "1654"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "river route present",
+   "ok": true,
+   "detail": "横瀬川:13.1 荒川:123.4"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "month slider updates layer",
+   "ok": true,
+   "detail": "9月"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "element switch to temperature",
+   "ok": true,
+   "detail": "月平均気温9月・平年値の階級"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "inspect shows elevation + climate",
+   "ok": true,
+   "detail": " 横瀬駅35.9847°N 139.0981°E 標高約 251 m 降水量（9月）250〜300 mm平均気温（9月）20〜22 ℃ 3次メッシュ53397087 月降水量（mm）30001月: 0〜50 mm2月: 0〜50 mm3月:"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "raindrop reaches 横瀬川 and Tokyo Bay",
+   "ok": true,
+   "detail": "斜面を約0.8 km 下って横瀬川へ。そこから 横瀬川 → 荒川 を約132 km 流れて東京湾へ（計 約133 km）。標高差 約25 m（251 m → 226 m） 300200 00.8 km 標高断面（m）— "
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "journey: all 7 chapters render; chapter 2 draws raindrop",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "quiz all correct → full score",
+   "ok": true,
+   "detail": "7問中 7問 正解"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "quiz wrong answer → 不正解 + correct answer shown",
+   "ok": true,
+   "detail": "不正解 — 正解は「武甲山の山頂付近」"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "sources dialog lists sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "ctx": "index.html@pc",
+   "name": "no console/page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "UI ready (ms)",
+   "ok": true,
+   "detail": "135"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "map tiles loaded (ms)",
+   "ok": true,
+   "detail": "1271"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "climate mesh loaded (cells)",
+   "ok": true,
+   "detail": "1521"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "climate layer rendered",
+   "ok": true,
+   "detail": "339"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "legend rows",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "3D terrain on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "terrain elevation at 武甲山 > 1000 m (×1.3 exaggeration)",
+   "ok": true,
+   "detail": "1654"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "river route present",
+   "ok": true,
+   "detail": "横瀬川:13.1 荒川:123.4"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "month slider updates layer",
+   "ok": true,
+   "detail": "9月"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "element switch to temperature",
+   "ok": true,
+   "detail": "月平均気温9月・平年値の階級"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "inspect shows elevation + climate",
+   "ok": true,
+   "detail": " 横瀬駅35.9847°N 139.0981°E 標高約 251 m 降水量（9月）250〜300 mm平均気温（9月）20〜22 ℃ 3次メッシュ53397087 月降水量（mm）30001月: 0〜50 mm2月: 0〜50 mm3月:"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "raindrop reaches 横瀬川 and Tokyo Bay",
+   "ok": true,
+   "detail": "斜面を約0.8 km 下って横瀬川へ。そこから 横瀬川 → 荒川 を約132 km 流れて東京湾へ（計 約133 km）。標高差 約25 m（251 m → 226 m） 300200 00.8 km 標高断面（m）— "
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "journey: all 7 chapters render; chapter 2 draws raindrop",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "quiz all correct → full score",
+   "ok": true,
+   "detail": "7問中 7問 正解"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "quiz wrong answer → 不正解 + correct answer shown",
+   "ok": true,
+   "detail": "不正解 — 正解は「武甲山の山頂付近」"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "sources dialog lists sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "ctx": "index.html@sp",
+   "name": "no console/page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "UI ready (ms)",
+   "ok": true,
+   "detail": "117"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "map tiles loaded (ms)",
+   "ok": true,
+   "detail": "1728"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "climate mesh loaded (cells)",
+   "ok": true,
+   "detail": "1521"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "climate layer rendered",
+   "ok": true,
+   "detail": "759"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "legend rows",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "3D terrain on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "terrain elevation at 武甲山 > 1000 m (×1.3 exaggeration)",
+   "ok": true,
+   "detail": "1654"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "river route present",
+   "ok": true,
+   "detail": "横瀬川:13.1 荒川:123.4"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "month slider updates layer",
+   "ok": true,
+   "detail": "9月"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "element switch to temperature",
+   "ok": true,
+   "detail": "月平均気温9月・平年値の階級"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "inspect shows elevation + climate",
+   "ok": true,
+   "detail": " 横瀬駅35.9847°N 139.0981°E 標高約 251 m 降水量（9月）250〜300 mm平均気温（9月）20〜22 ℃ 3次メッシュ53397087 月降水量（mm）30001月: 0〜50 mm2月: 0〜50 mm3月:"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "raindrop reaches 横瀬川 and Tokyo Bay",
+   "ok": true,
+   "detail": "斜面を約0.8 km 下って横瀬川へ。そこから 横瀬川 → 荒川 を約132 km 流れて東京湾へ（計 約133 km）。標高差 約25 m（251 m → 226 m） 300200 00.8 km 標高断面（m）— "
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "journey: all 7 chapters render; chapter 2 draws raindrop",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "quiz all correct → full score",
+   "ok": true,
+   "detail": "7問中 7問 正解"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "quiz wrong answer → 不正解 + correct answer shown",
+   "ok": true,
+   "detail": "不正解 — 正解は「武甲山の山頂付近」"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "sources dialog lists sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "ctx": "variants/a.html@pc",
+   "name": "no console/page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "UI ready (ms)",
+   "ok": true,
+   "detail": "130"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "map tiles loaded (ms)",
+   "ok": true,
+   "detail": "1823"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "climate mesh loaded (cells)",
+   "ok": true,
+   "detail": "1521"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "climate layer rendered",
+   "ok": true,
+   "detail": "1071"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "legend rows",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "3D terrain on",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "terrain elevation at 武甲山 > 1000 m (×1.3 exaggeration)",
+   "ok": true,
+   "detail": "1654"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "river route present",
+   "ok": true,
+   "detail": "横瀬川:13.1 荒川:123.4"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "month slider updates layer",
+   "ok": true,
+   "detail": "9月"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "element switch to temperature",
+   "ok": true,
+   "detail": "月平均気温9月・平年値の階級"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "inspect shows elevation + climate",
+   "ok": true,
+   "detail": " 横瀬駅35.9847°N 139.0981°E 標高約 251 m 降水量（9月）250〜300 mm平均気温（9月）20〜22 ℃ 3次メッシュ53397087 月降水量（mm）30001月: 0〜50 mm2月: 0〜50 mm3月:"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "raindrop reaches 横瀬川 and Tokyo Bay",
+   "ok": true,
+   "detail": "斜面を約0.8 km 下って横瀬川へ。そこから 横瀬川 → 荒川 を約132 km 流れて東京湾へ（計 約133 km）。標高差 約25 m（251 m → 226 m） 300200 00.8 km 標高断面（m）— "
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "journey: all 7 chapters render; chapter 2 draws raindrop",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "quiz all correct → full score",
+   "ok": true,
+   "detail": "7問中 7問 正解"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "quiz wrong answer → 不正解 + correct answer shown",
+   "ok": true,
+   "detail": "不正解 — 正解は「武甲山の山頂付近」"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "sources dialog lists sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "ctx": "variants/b.html@pc",
+   "name": "no console/page errors",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

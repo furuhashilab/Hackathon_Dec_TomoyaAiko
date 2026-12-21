@@ -1,0 +1,112 @@
+{
+ "M": [
+  [
+   445.07445382295646,
+   0.7449398348241157
+  ],
+  [
+   0.06883161760373131,
+   -541.2626357406397
+  ]
+ ],
+ "T": [
+  -52366.87955999314,
+  26152.32962346677
+ ],
+ "coast_cells": 52416,
+ "coast_agreement": 0.9837644993894994,
+ "m_per_px_x": 203.49604597021764,
+ "m_per_px_y": 204.98347307397654,
+ "alignment_candidates": [
+  {
+   "shift_px": [
+    -7.1,
+    -3.02
+   ],
+   "r_tmean13_vs_elev": -0.9223,
+   "coast_agreement": 0.9756
+  },
+  {
+   "shift_px": [
+    -7.1,
+    1.49
+   ],
+   "r_tmean13_vs_elev": -0.9042,
+   "coast_agreement": 0.9766
+  },
+  {
+   "shift_px": [
+    -7.1,
+    6.01
+   ],
+   "r_tmean13_vs_elev": -0.8761,
+   "coast_agreement": 0.9747
+  },
+  {
+   "shift_px": [
+    -1.53,
+    -3.02
+   ],
+   "r_tmean13_vs_elev": -0.9564,
+   "coast_agreement": 0.981
+  },
+  {
+   "shift_px": [
+    -1.53,
+    1.49
+   ],
+   "r_tmean13_vs_elev": -0.93,
+   "coast_agreement": 0.9826
+  },
+  {
+   "shift_px": [
+    -1.53,
+    6.01
+   ],
+   "r_tmean13_vs_elev": -0.8915,
+   "coast_agreement": 0.9783
+  },
+  {
+   "shift_px": [
+    4.03,
+    -3.02
+   ],
+   "r_tmean13_vs_elev": -0.9213,
+   "coast_agreement": 0.9825
+  },
+  {
+   "shift_px": [
+    4.03,
+    1.49
+   ],
+   "r_tmean13_vs_elev": -0.9122,
+   "coast_agreement": 0.9815
+  },
+  {
+   "shift_px": [
+    4.03,
+    6.01
+   ],
+   "r_tmean13_vs_elev": -0.8831,
+   "coast_agreement": 0.9768
+  }
+ ],
+ "phase_shift_px": [
+  -1.5317153363934777,
+  -3.0157829467579957
+ ],
+ "edge_offset_cells_before": [
+  0.2567016018732632,
+  0.33201018212437916
+ ],
+ "edge_offset_cells_after": [
+  0.08689002455676181,
+  0.12367800577291249
+ ],
+ "edge_within_0.15_cell": [
+  0.8259940357852883,
+  0.6480795221694206
+ ],
+ "edges_tested": 43057,
+ "method": "coastline (N03) affine fit + 1km-mesh edge phase refinement (\u00b10.5 cell) + cell-offset choice by max |r|(tmean_13 class, GSI DEM cell-mean elevation)"
+}

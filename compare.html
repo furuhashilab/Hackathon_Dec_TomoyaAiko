@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A/B デザイン比較 — YOKOZE 雨のゆくえ</title>
+<link rel="stylesheet" href="css/base.css">
+<style>
+  body { overflow: auto; padding: 24px; }
+  h1 { font-family: var(--serif); font-size: 1.6rem; margin-bottom: 4px; }
+  .bar { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin: 12px 0 16px; font-size: .9rem; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .pair figure { margin: 0; }
+  .pair figcaption { font-size: .9rem; color: var(--ink); margin-bottom: 6px; }
+  .pair figcaption b { font-family: var(--serif); font-size: 1.05rem; }
+  iframe { width: 100%; height: 640px; border: 1px solid var(--ink); background: var(--paper); }
+  body.sp iframe { width: 390px; height: 760px; }
+  table { border-collapse: collapse; margin-top: 24px; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid var(--rule); padding: 6px 12px; text-align: left; }
+  td.n { text-align: center; }
+  .note { max-width: 760px; font-size: .85rem; color: var(--ink-2); }
+  @media (max-width: 900px) { .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<h1>A/B デザイン比較</h1>
+<p class="note">同じデータ・同じ機能（探索・雨の旅・地図クイズ）を、2つのレイアウトで実装しました。最終版（<a href="index.html">index.html</a>）は両案の長所を組み合わせています。評価は制作者によるもので、利用者を対象にした統計的なA/Bテストではありません。根拠は DESIGN_DECISIONS.md と docs/screenshots/ を参照してください。</p>
+<div class="bar">
+  <label><input type="radio" name="sz" value="pc" checked> PC幅</label>
+  <label><input type="radio" name="sz" value="sp"> スマートフォン幅（390px）</label>
+  <span>モード:</span>
+  <label><input type="radio" name="mode" value="explore" checked> 探索</label>
+  <label><input type="radio" name="mode" value="journey"> 雨の旅</label>
+  <label><input type="radio" name="mode" value="quiz"> 地図クイズ</label>
+</div>
+<div class="pair">
+  <figure><figcaption><b>Variant A — Scientific Atlas</b>　左に常設の紙面、右に地図。凡例・地点情報を常に表示。</figcaption><iframe id="fa" title="Variant A" loading="lazy"></iframe></figure>
+  <figure><figcaption><b>Variant B — Immersive Journey</b>　全画面3D地図に小さな紙片を重ねる。最初は「雨の旅」。</figcaption><iframe id="fb" title="Variant B" loading="lazy"></iframe></figure>
+</div>
+<table>
+  <caption style="text-align:left;font-family:var(--serif);font-size:1.1rem;margin-bottom:6px">制作者による5段階評価（2026-12-22、PC 1440×900 / スマホ 390×844 のスクリーンショットと実操作に基づく）</caption>
+  <thead><tr><th>観点</th><th>A</th><th>B</th><th>根拠</th></tr></thead>
+  <tbody id="scores"></tbody>
+</table>
+<script>
+const S = [
+  ['第一印象', 3, 4, 'Bは地形が画面全体に広がり印象が強い。Aは落ち着いた地図帳の紙面'],
+  ['独自性', 4, 4, 'どちらも紙色の地図・明朝見出し・細罫で統一。汎用ダッシュボード的なカードは不使用'],
+  ['地図の視認性', 3, 4, 'Bは地図面積が大きい。ただしBのパネルが地図の一部を覆う'],
+  ['操作の分かりやすさ', 4, 3, 'Aは全操作が常に見える。Bは探索の操作が浮いたパネルに収まり、凡例と離れる'],
+  ['学習体験', 3, 4, 'Bの物語用の大きな見出しと全面地図は「雨の旅」に向く'],
+  ['GISとしての実用性', 4, 3, 'Aは地点情報・12か月グラフ・断面図を地図を隠さず並べられる'],
+  ['モバイルでの操作性', 2, 4, 'Aはスマホで地図の高さが約200pxに縮み、出典表示が地図を覆った。Bは地図が広い'],
+  ['アクセシビリティ', 4, 3, 'Aは情報が文書順に並び読み上げ順が自然。Bは凡例が別位置に浮く'],
+  ['表示パフォーマンス', 4, 4, '同一データ・同一コード。描画面積の差はわずか'],
+  ['保守・拡張性', 4, 4, '同じテンプレートとJSから生成し、CSSだけが異なる'],
+];
+const tb = document.getElementById('scores');
+let sa = 0, sb = 0;
+for (const [k, a, b, r] of S) { sa += a; sb += b; tb.insertAdjacentHTML('beforeend', `<tr><td>${k}</td><td class="n">${a}</td><td class="n">${b}</td><td>${r}</td></tr>`); }
+tb.insertAdjacentHTML('beforeend', `<tr><th>合計</th><th class="n">${sa}</th><th class="n">${sb}</th><th>→ 最終版はAの常設パネル（PC）＋Bの地図上凡例・物語の組版・スマホの全面地図</th></tr>`);
+const upd = () => {
+  const sz = document.querySelector('[name=sz]:checked').value, mode = document.querySelector('[name=mode]:checked').value;
+  document.body.classList.toggle('sp', sz === 'sp');
+  document.getElementById('fa').src = `variants/a.html?mode=${mode}`;
+  document.getElementById('fb').src = `variants/b.html?mode=${mode}`;
+};
+document.querySelectorAll('input').forEach((i) => i.addEventListener('change', upd));
+upd();
+</script>
+</body>
+</html>

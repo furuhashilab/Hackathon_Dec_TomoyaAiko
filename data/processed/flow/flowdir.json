@@ -1,0 +1,17 @@
+{
+ "zoom": 12,
+ "origin_global_px": [
+  929009.0,
+  411148.0
+ ],
+ "width": 1369,
+ "height": 1152,
+ "tile_size": 256,
+ "codes": "uint8 row-major; 0=off-grid,1..8 = N,NE,E,SE,S,SW,W,NW",
+ "elev": "elev_dm.bin uint16 little-endian, 0.1 m units",
+ "catchment_area_km2": 77.4,
+ "outlet": [
+  139.09978866577148,
+  36.0442411432578
+ ]
+}

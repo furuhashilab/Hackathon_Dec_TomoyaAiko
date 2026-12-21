@@ -1,0 +1,2688 @@
+{
+ "note": "class index -> range. min/max null = open-ended. colours as in the JMA source images.",
+ "units": {
+  "prec": "mm",
+  "tmean": "°C"
+ },
+ "legends": {
+  "prec_01": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_02": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_03": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_04": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_05": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_06": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_07": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_08": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_09": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_10": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_11": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_12": [
+   {
+    "min": null,
+    "max": 0,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 0,
+    "max": 50,
+    "color": "#dae9ff"
+   },
+   {
+    "min": 50,
+    "max": 100,
+    "color": "#aad6ff"
+   },
+   {
+    "min": 100,
+    "max": 150,
+    "color": "#66b2ff"
+   },
+   {
+    "min": 150,
+    "max": 200,
+    "color": "#2089ff"
+   },
+   {
+    "min": 200,
+    "max": 250,
+    "color": "#0c5dff"
+   },
+   {
+    "min": 250,
+    "max": 300,
+    "color": "#3566ca"
+   },
+   {
+    "min": 300,
+    "max": 350,
+    "color": "#cad035"
+   },
+   {
+    "min": 350,
+    "max": 400,
+    "color": "#ffd200"
+   },
+   {
+    "min": 400,
+    "max": 450,
+    "color": "#ff9d00"
+   },
+   {
+    "min": 450,
+    "max": 500,
+    "color": "#ff5c00"
+   },
+   {
+    "min": 500,
+    "max": 550,
+    "color": "#f6230d"
+   },
+   {
+    "min": 550,
+    "max": 600,
+    "color": "#ca0c4a"
+   },
+   {
+    "min": 600,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "prec_13": [
+   {
+    "min": null,
+    "max": 600,
+    "color": "#f2f2ff"
+   },
+   {
+    "min": 600,
+    "max": 800,
+    "color": "#e1ebff"
+   },
+   {
+    "min": 800,
+    "max": 1000,
+    "color": "#bfdeff"
+   },
+   {
+    "min": 1000,
+    "max": 1200,
+    "color": "#9cd0ff"
+   },
+   {
+    "min": 1200,
+    "max": 1400,
+    "color": "#68b3ff"
+   },
+   {
+    "min": 1400,
+    "max": 1600,
+    "color": "#3496ff"
+   },
+   {
+    "min": 1600,
+    "max": 1800,
+    "color": "#1878ff"
+   },
+   {
+    "min": 1800,
+    "max": 2000,
+    "color": "#0b59ff"
+   },
+   {
+    "min": 2000,
+    "max": 2200,
+    "color": "#1651e8"
+   },
+   {
+    "min": 2200,
+    "max": 2400,
+    "color": "#809b80"
+   },
+   {
+    "min": 2400,
+    "max": 2600,
+    "color": "#e8e516"
+   },
+   {
+    "min": 2600,
+    "max": 2800,
+    "color": "#ffd700"
+   },
+   {
+    "min": 2800,
+    "max": 3000,
+    "color": "#ffb100"
+   },
+   {
+    "min": 3000,
+    "max": 3200,
+    "color": "#ff8800"
+   },
+   {
+    "min": 3200,
+    "max": 3400,
+    "color": "#ff5a00"
+   },
+   {
+    "min": 3400,
+    "max": 3600,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 3600,
+    "max": 3800,
+    "color": "#e21928"
+   },
+   {
+    "min": 3800,
+    "max": 4000,
+    "color": "#c30853"
+   },
+   {
+    "min": 4000,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_01": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_02": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_03": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_04": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_05": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_06": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_07": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_08": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_09": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_10": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_11": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_12": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ],
+  "tmean_13": [
+   {
+    "min": null,
+    "max": -16,
+    "color": "#002080"
+   },
+   {
+    "min": -16,
+    "max": -14,
+    "color": "#00279a"
+   },
+   {
+    "min": -14,
+    "max": -12,
+    "color": "#0034ce"
+   },
+   {
+    "min": -12,
+    "max": -10,
+    "color": "#0043ff"
+   },
+   {
+    "min": -10,
+    "max": -8,
+    "color": "#0066ff"
+   },
+   {
+    "min": -8,
+    "max": -6,
+    "color": "#0088ff"
+   },
+   {
+    "min": -6,
+    "max": -4,
+    "color": "#2eabff"
+   },
+   {
+    "min": -4,
+    "max": -2,
+    "color": "#7aceff"
+   },
+   {
+    "min": -2,
+    "max": 0,
+    "color": "#beecfe"
+   },
+   {
+    "min": 0,
+    "max": 2,
+    "color": "#daf5f8"
+   },
+   {
+    "min": 2,
+    "max": 4,
+    "color": "#f7fdf2"
+   },
+   {
+    "min": 4,
+    "max": 6,
+    "color": "#ffffd5"
+   },
+   {
+    "min": 6,
+    "max": 8,
+    "color": "#ffffb1"
+   },
+   {
+    "min": 8,
+    "max": 10,
+    "color": "#fffe85"
+   },
+   {
+    "min": 10,
+    "max": 12,
+    "color": "#fffa48"
+   },
+   {
+    "min": 12,
+    "max": 14,
+    "color": "#fff60a"
+   },
+   {
+    "min": 14,
+    "max": 16,
+    "color": "#ffd600"
+   },
+   {
+    "min": 16,
+    "max": 18,
+    "color": "#ffb000"
+   },
+   {
+    "min": 18,
+    "max": 20,
+    "color": "#ff8700"
+   },
+   {
+    "min": 20,
+    "max": 22,
+    "color": "#ff5900"
+   },
+   {
+    "min": 22,
+    "max": 24,
+    "color": "#ff2b00"
+   },
+   {
+    "min": 24,
+    "max": 26,
+    "color": "#e21928"
+   },
+   {
+    "min": 26,
+    "max": 28,
+    "color": "#c30853"
+   },
+   {
+    "min": 28,
+    "max": null,
+    "color": "#b40068"
+   }
+  ]
+ },
+ "report": {
+  "prec_01": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 4
+  },
+  "prec_02": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 0
+  },
+  "prec_03": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 0
+  },
+  "prec_04": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 1
+  },
+  "prec_05": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 6
+  },
+  "prec_06": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 19
+  },
+  "prec_07": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 2
+  },
+  "prec_08": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 0
+  },
+  "prec_09": {
+   "non_exact_colour_cells": 436,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 8
+  },
+  "prec_10": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 1
+  },
+  "prec_11": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 13
+  },
+  "prec_12": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 4
+  },
+  "prec_13": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 13
+  },
+  "tmean_01": {
+   "non_exact_colour_cells": 509,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 36
+  },
+  "tmean_02": {
+   "non_exact_colour_cells": 308,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 36
+  },
+  "tmean_03": {
+   "non_exact_colour_cells": 50,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 32
+  },
+  "tmean_04": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 32
+  },
+  "tmean_05": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 26
+  },
+  "tmean_06": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 33
+  },
+  "tmean_07": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 37
+  },
+  "tmean_08": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 20
+  },
+  "tmean_09": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 20
+  },
+  "tmean_10": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 25
+  },
+  "tmean_11": {
+   "non_exact_colour_cells": 4,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 24
+  },
+  "tmean_12": {
+   "non_exact_colour_cells": 175,
+   "max_rgb_distance": 1,
+   "cells_with_mixed_3x3": 37
+  },
+  "tmean_13": {
+   "non_exact_colour_cells": 0,
+   "max_rgb_distance": 0,
+   "cells_with_mixed_3x3": 27
+  }
+ }
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Variant B: Immersive Journey — YOKOZE</title>
+<meta name="description" content="埼玉県横瀬町に降った一滴の雨を起点に、気候・地形・流域のつながりを3D地図で探るデジタル地図帳。">
+<meta name="theme-color" content="#efebe1">
+<link rel="stylesheet" href="../vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/variant-b.css">
+<script src="../vendor/maplibre-gl.js" defer></script>
+<script src="../vendor/pmtiles.js" defer></script>
+<script type="module">
+  import { start } from '../src/app.js';
+  if (document.readyState === 'complete') start(); else addEventListener('load', start);
+</script>
+</head>
+<body data-variant="b" data-default-mode="journey" data-mode="journey">
+<a class="skip" href="#panel">操作パネルへ移動</a>
+<div id="map" role="region" aria-label="横瀬町周辺の3D地図。地図をクリックすると地点情報を表示します"></div>
+
+<header class="masthead">
+  <h1 class="wordmark"><span class="wm-main">YOKOZE</span><span class="wm-dash" aria-hidden="true">—</span><span class="wm-sub">雨のゆくえ</span></h1>
+  <p class="wm-en">Journey of a Raindrop · 埼玉県横瀬町の気候・地形・川</p>
+  <nav class="modes" aria-label="表示モード">
+    <button type="button" data-mode-btn="explore">探索</button>
+    <button type="button" data-mode-btn="journey">雨の旅</button>
+    <button type="button" data-mode-btn="quiz">地図クイズ</button>
+  </nav>
+</header>
+
+<aside id="panel" class="panel" aria-label="操作パネル" tabindex="-1">
+  <button id="panel-toggle" class="panel-toggle" type="button" aria-controls="panel"><span>パネル</span></button>
+
+  <section data-mode="explore" class="sec sec-explore" aria-labelledby="h-explore">
+    <h2 id="h-explore" class="sec-title">探索 <span>Explore</span></h2>
+    <p class="lede">地図をクリックすると、その地点の標高と気候（平年値の階級）がわかります。月を動かして、季節による違いを見てください。</p>
+    <fieldset class="seg">
+      <legend>気候レイヤー</legend>
+      <label><input type="radio" name="element" value="prec" checked><span>降水量</span></label>
+      <label><input type="radio" name="element" value="tmean"><span>平均気温</span></label>
+      <label><input type="radio" name="element" value="none"><span>なし</span></label>
+    </fieldset>
+    <div class="month-ctl">
+      <label for="month">月 <output id="month-label" for="month">年</output></label>
+      <input id="month" type="range" min="1" max="13" step="1" value="13">
+      <div class="month-ticks" aria-hidden="true"><span data-m="1">1</span><span data-m="2">2</span><span data-m="3">3</span><span data-m="4">4</span><span data-m="5">5</span><span data-m="6">6</span><span data-m="7">7</span><span data-m="8">8</span><span data-m="9">9</span><span data-m="10">10</span><span data-m="11">11</span><span data-m="12">12</span><span data-m="13">年</span></div>
+    </div>
+    <label class="opacity">気候レイヤーの不透明度 <input id="opacity" type="range" min="0.1" max="1" step="0.05" value="0.72"></label>
+    <fieldset class="layers">
+      <legend>重ねる情報</legend>
+      <label><input type="checkbox" id="lyr-route"><i class="sw sw-route"></i>横瀬川 → 荒川 → 東京湾</label>
+      <label><input type="checkbox" id="lyr-catchment"><i class="sw sw-catch"></i>横瀬川の流域（標高からの推定）</label>
+      <label><input type="checkbox" id="lyr-rivers"><i class="sw sw-river"></i>河川・水域</label>
+      <label><input type="checkbox" id="lyr-admin"><i class="sw sw-admin"></i>行政界（太線: 横瀬町）</label>
+    </fieldset>
+    <div class="row">
+      <label for="base">背景</label>
+      <select id="base"><option value="none">地形の陰影のみ</option><option value="pale">淡色地図</option><option value="photo">空中写真</option></select>
+      <button id="terrain" type="button" aria-pressed="true">3D 表示中</button>
+    </div>
+  </section>
+
+  <section data-mode="journey" class="sec sec-journey" hidden aria-labelledby="journey-title">
+    <div id="journey">
+      <div id="journey-text" tabindex="-1">
+        <p id="journey-kicker" class="kicker"></p>
+        <h2 id="journey-title" class="j-title"></h2>
+        <p id="journey-body" class="j-body"></p>
+        <p id="journey-sources" class="src"></p>
+      </div>
+      <div class="j-nav">
+        <button id="journey-prev" type="button">前へ</button>
+        <ol id="journey-steps" class="j-steps" aria-label="章"></ol>
+        <button id="journey-next" type="button" class="primary">次へ</button>
+      </div>
+      <p id="journey-disclaimer" class="caveat"></p>
+    </div>
+  </section>
+
+  <section data-mode="quiz" class="sec sec-quiz" hidden aria-label="地図クイズ">
+    <div id="quiz"></div>
+  </section>
+
+  <section class="sec inspect" aria-labelledby="h-inspect">
+    <h3 id="h-inspect" class="sub-title">地点</h3>
+    <div id="inspect-body" aria-live="polite"><p class="hint">地図上の地点や地名をクリックしてください。</p></div>
+    <button id="drop-here" type="button" class="primary" disabled>ここに雨を落とす</button>
+  </section>
+  <section id="drop-summary" class="sec drop-summary" hidden aria-live="polite"></section>
+
+  <section class="sec legend-sec"><div id="legend" class="legend"></div></section>
+</aside>
+
+<div id="notice" class="notice" hidden role="status"></div>
+<footer class="credits"><button id="about-btn" type="button">データと出典</button><a href="../compare.html">A/B比較へ</a></footer>
+
+<dialog id="about" aria-labelledby="about-title">
+  <h2 id="about-title">データと出典</h2>
+  <p>この地図は、公開されているオープンデータを加工して作成しました。気候は気象庁「メッシュ平年値図」（統計期間1991〜2020年）の色区分を約1 kmメッシュごとに読み取ったもので、<b>値の範囲（階級）</b>を示します。メッシュ平年値自体も推定値で誤差を含みます。</p>
+  <p>雨粒の経路と横瀬川の流域は、国土地理院の標高データ（約30 m格子）から計算した推定です。地下水、用水路、ダムの操作は考慮していません。</p>
+  <ul id="about-sources" class="about-sources"></ul>
+  <p class="small">このサイトの独自部分は CC BY 4.0。荒川下流の流路線は OpenStreetMap 由来のため ODbL 1.0。詳細はリポジトリの DATA_SOURCES.md を参照。</p>
+  <button id="about-close" type="button" class="primary">閉じる</button>
+</dialog>
+</body>
+</html>

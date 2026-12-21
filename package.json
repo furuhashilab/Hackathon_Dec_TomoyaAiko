@@ -1,0 +1,20 @@
+{
+  "name": "yokoze-raindrop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YOKOZE — 雨のゆくえ / Journey of a Raindrop: 横瀬町の気候・地形・河川を統合した3D WebGIS",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node tests/e2e.mjs",
+    "check-links": "node scripts/check_links.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.2",
+    "pmtiles": "4.5.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

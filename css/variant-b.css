@@ -1,0 +1,27 @@
+/* Variant B: Immersive Journey — 全画面3D地図。物語の文章を小さな紙片として重ね、操作は最小限 */
+:root { --card: 380px; }
+.masthead { position: fixed; top: var(--s4); left: var(--s4); z-index: 5; display: flex; align-items: baseline; gap: var(--s5); background: var(--paper-2); padding: var(--s2) var(--s4); border: 1px solid var(--ink); }
+.wordmark { font-size: 1.15rem; }
+.wm-en { display: none; }
+.modes button { padding: 2px 0; }
+.panel { position: fixed; left: var(--s4); bottom: var(--s5); width: var(--card); max-height: calc(100vh - 120px); overflow-y: auto; z-index: 4; background: var(--paper-2); border: 1px solid var(--ink); padding: var(--s4) var(--s5); }
+.panel-toggle { display: none; }
+.sec.inspect, .sec.drop-summary { border-top: 1px solid var(--rule); padding-top: var(--s3); margin-top: var(--s3); }
+.sec-explore .lede, .sec-explore .opacity, .sec-explore .sec-title { display: none; }
+body[data-mode="journey"] .inspect, body[data-mode="journey"] .legend-sec { display: none; }
+body:not(.has-inspect) .inspect { display: none; }
+.legend-sec { position: fixed; right: var(--s4); bottom: 36px; width: 210px; background: var(--paper-2); border: 1px solid var(--ink) !important; padding: var(--s3) !important; margin: 0 !important; }
+.legend-note { display: none; }
+.j-title { font-size: 1.7rem; }
+.j-body { font-size: 1.02rem; }
+.credits { left: var(--s4); top: 76px; }
+@media (max-width: 759px) {
+  .masthead { left: var(--s2); right: var(--s2); top: var(--s2); padding: 6px var(--s3); gap: var(--s3); flex-wrap: wrap; }
+  .wordmark { font-size: 1rem; }
+  .modes { gap: var(--s3); font-size: 0.9rem; }
+  .panel { left: 0; right: 0; bottom: 0; width: auto; max-height: 48vh; border-width: 1px 0 0; padding: var(--s3) var(--s4) var(--s5); }
+  .legend-sec { display: none; }
+  .j-title { font-size: 1.3rem; }
+  .credits { left: auto; right: var(--s2); top: auto; bottom: calc(48vh + 6px); }
+}
+@media (max-width: 759px) { .maplibregl-ctrl-top-right { top: 56px; } }

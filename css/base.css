@@ -1,0 +1,176 @@
+/* 共通: トークン・タイポグラフィ・部品。レイアウトは variant-*.css / final.css */
+:root {
+  --paper: #efebe1;
+  --paper-2: #f8f6f0;
+  --ink: #1f2623;
+  --ink-2: #434c48;
+  --muted: #6a706b;
+  --rule: #cbc3b1;
+  --rule-2: #e0dacb;
+  --water: #1d5b86;
+  --drop: #0a7cc1;
+  --warm: #a24f22;
+  --serif: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
+  --sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --radius: 2px;
+  font-size: 15px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.65; -webkit-font-smoothing: antialiased; font-feature-settings: "palt"; }
+#map { position: absolute; inset: 0; background: var(--paper); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--water); text-underline-offset: 2px; }
+h1, h2, h3 { margin: 0; font-weight: 600; }
+p { margin: 0 0 var(--s3); }
+.skip { position: absolute; left: -999px; top: 0; z-index: 100; background: var(--ink); color: #fff; padding: var(--s2) var(--s3); }
+.skip:focus { left: var(--s2); }
+:focus-visible { outline: 2px solid var(--drop); outline-offset: 2px; }
+
+/* 見出し */
+.wordmark { font-family: var(--serif); font-weight: 600; letter-spacing: 0.04em; line-height: 1.1; display: flex; align-items: baseline; gap: 0.35em; flex-wrap: wrap; }
+.wm-main { letter-spacing: 0.18em; }
+.wm-dash { color: var(--muted); font-weight: 400; }
+.wm-en { color: var(--muted); font-size: 0.8rem; letter-spacing: 0.02em; margin: var(--s1) 0 0; }
+.sec-title { font-family: var(--serif); font-size: 1.25rem; display: flex; align-items: baseline; gap: var(--s2); }
+.sec-title span, .legend-title span { font-family: var(--sans); font-size: 0.72rem; color: var(--muted); font-weight: 400; letter-spacing: 0.06em; }
+.sub-title { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--muted); font-weight: 600; text-transform: uppercase; margin-bottom: var(--s2); }
+.lede { color: var(--ink-2); font-size: 0.9rem; }
+.small, .caveat { font-size: 0.78rem; color: var(--muted); }
+.caveat { border-left: 2px solid var(--rule); padding-left: var(--s2); margin-top: var(--s3); }
+.mono { font-variant-numeric: tabular-nums; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.85em; }
+
+/* モード切替（テキストのタブ） */
+.modes { display: flex; gap: var(--s4); }
+.modes button { background: none; border: 0; padding: var(--s1) 0; cursor: pointer; color: var(--muted); border-bottom: 2px solid transparent; font-weight: 600; letter-spacing: 0.04em; }
+.modes button:hover { color: var(--ink); }
+.modes button[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+
+/* フォーム部品 */
+fieldset { border: 0; padding: 0; margin: 0 0 var(--s4); }
+legend, .month-ctl > label, .opacity, .row > label { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.06em; font-weight: 600; }
+legend { margin-bottom: var(--s2); padding: 0; }
+.seg { display: flex; flex-wrap: wrap; gap: 0; }
+.seg legend { width: 100%; }
+.seg label { position: relative; }
+.seg input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.seg span { display: block; padding: 6px 14px; border: 1px solid var(--rule); margin-right: -1px; font-size: 0.9rem; background: var(--paper-2); }
+.seg input:checked + span { background: var(--ink); color: var(--paper-2); border-color: var(--ink); }
+.seg input:focus-visible + span { outline: 2px solid var(--drop); outline-offset: 1px; }
+.month-ctl { margin-bottom: var(--s4); }
+.month-ctl output { font-family: var(--serif); font-size: 1.15rem; color: var(--ink); margin-left: var(--s2); letter-spacing: 0; }
+input[type=range] { width: 100%; accent-color: var(--ink); margin: var(--s1) 0 0; }
+.month-ticks { display: grid; grid-template-columns: repeat(13, 1fr); font-size: 0.68rem; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+.month-ticks span.on { color: var(--ink); font-weight: 700; }
+.opacity { display: block; margin-bottom: var(--s4); }
+.layers label { display: flex; align-items: center; gap: var(--s2); font-size: 0.88rem; padding: 3px 0; cursor: pointer; }
+.layers input { accent-color: var(--ink); margin: 0; }
+.sw { width: 22px; height: 10px; flex: none; display: inline-block; }
+.sw-route { border-bottom: 3px solid var(--water); height: 7px; }
+.sw-catch { background: rgba(29, 91, 134, .12); border: 1.5px dashed var(--water); }
+.sw-river { border-bottom: 1.5px solid #4f86ab; height: 6px; }
+.sw-admin { border-bottom: 2px solid var(--ink); height: 6px; }
+.row { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s4); }
+select { border: 1px solid var(--rule); background: var(--paper-2); padding: 5px 8px; border-radius: var(--radius); }
+button { cursor: pointer; border: 1px solid var(--rule); background: var(--paper-2); padding: 6px 12px; border-radius: var(--radius); }
+button:hover:not(:disabled) { border-color: var(--ink); }
+button:disabled { opacity: 0.45; cursor: default; }
+button.primary { background: var(--ink); color: var(--paper-2); border-color: var(--ink); }
+button.primary:hover:not(:disabled) { background: #000; }
+#terrain[aria-pressed="true"] { border-color: var(--ink); }
+
+/* 凡例 */
+.legend-title { font-size: 0.95rem; font-family: var(--serif); display: flex; gap: var(--s2); align-items: baseline; margin-bottom: var(--s2); }
+.legend-list { list-style: none; margin: 0 0 var(--s2); padding: 0; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.legend-list li { display: flex; align-items: center; gap: var(--s2); line-height: 1.5; }
+.legend-list i { width: 26px; height: 14px; display: inline-block; flex: none; border: 1px solid rgba(0, 0, 0, .08); }
+.legend-note, .legend-empty { font-size: 0.72rem; color: var(--muted); margin: 0; }
+
+/* 地点情報 */
+.inspect-place { font-family: var(--serif); font-size: 1.05rem; margin-bottom: var(--s1); }
+.inspect-place span { display: block; font-family: var(--sans); font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.facts { margin: 0 0 var(--s2); display: grid; grid-template-columns: 1fr 1fr; gap: 2px var(--s3); }
+.facts div { border-top: 1px solid var(--rule-2); padding-top: 3px; }
+.facts dt { font-size: 0.7rem; color: var(--muted); }
+.facts dd { margin: 0; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+.hint { color: var(--muted); font-size: 0.85rem; }
+.chart-wrap { margin: var(--s2) 0; }
+.chart, .profile { width: 100%; height: auto; display: block; }
+.chart .lbl { font-size: 10px; fill: var(--ink-2); }
+.chart .ax, .profile .ax { font-size: 9px; fill: var(--muted); font-family: var(--sans); }
+figcaption { font-size: 0.7rem; color: var(--muted); }
+.drop-summary p { font-size: 0.9rem; }
+.drop-summary b { color: var(--water); }
+.profile { touch-action: none; cursor: crosshair; }
+
+/* 雨の旅 */
+.kicker { font-size: 0.75rem; letter-spacing: 0.12em; color: var(--water); font-weight: 700; margin-bottom: var(--s1); }
+.j-title { font-family: var(--serif); font-size: 1.5rem; line-height: 1.35; margin-bottom: var(--s3); }
+.j-body { font-size: 0.98rem; line-height: 1.85; }
+.src { font-size: 0.74rem; color: var(--muted); }
+.j-nav { display: flex; align-items: center; gap: var(--s2); margin-top: var(--s3); }
+.j-steps { list-style: none; display: flex; gap: 2px; padding: 0; margin: 0 auto; }
+.j-steps button { border: 0; background: none; padding: 4px 3px; font-size: 0.72rem; color: var(--muted); font-variant-numeric: tabular-nums; border-bottom: 2px solid var(--rule); border-radius: 0; }
+.j-steps button[aria-current="step"] { color: var(--ink); border-bottom-color: var(--water); font-weight: 700; }
+
+/* クイズ */
+.quiz-count { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--muted); display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; }
+.quiz-prompt { font-family: var(--serif); font-size: 1.25rem; line-height: 1.5; margin-bottom: var(--s2); }
+.quiz-task { font-size: 0.85rem; color: var(--ink-2); }
+.quiz-choices { list-style: none; padding: 0; margin: 0 0 var(--s3); display: grid; gap: 6px; }
+.quiz-choices button { width: 100%; text-align: left; padding: 9px 12px; position: relative; }
+.quiz-choices button.correct { border-color: var(--water); border-width: 2px; padding: 8px 11px; background: #e3edf2; }
+.quiz-choices button.correct::after { content: "正解"; position: absolute; right: 10px; font-size: 0.75rem; color: var(--water); font-weight: 700; }
+.quiz-choices button.wrong { border-color: var(--warm); text-decoration: line-through; color: var(--warm); }
+.quiz-choices button.wrong::after { content: "選んだ答え"; position: absolute; right: 10px; font-size: 0.72rem; text-decoration: none; }
+.verdict { font-weight: 700; }
+.verdict.ok { color: var(--water); }
+.verdict.ng { color: var(--warm); }
+.quiz-feedback p { font-size: 0.9rem; }
+
+/* 地図上の地名（HTMLマーカー） */
+.place { border: 0; background: none; padding: 0 2px; font-size: 12px; color: var(--ink); text-shadow: 0 0 2px var(--paper), 0 0 3px var(--paper), 0 0 4px var(--paper); cursor: pointer; white-space: nowrap; border-radius: 0; }
+.place:hover { text-decoration: underline; }
+.place-mountain { font-family: var(--serif); font-weight: 600; font-size: 13px; }
+.place-mountain::after { content: "▲"; display: block; text-align: center; font-size: 8px; line-height: 1; color: #6b5e4b; }
+.place-station { font-size: 11px; }
+.place-station::before { content: ""; display: inline-block; width: 6px; height: 6px; border: 1.5px solid var(--ink); background: #fff; margin-right: 3px; vertical-align: 1px; }
+.place-river { font-family: var(--serif); font-style: italic; color: var(--water); letter-spacing: 0.15em; }
+.place-lake { color: var(--water); font-size: 11px; }
+.place-municipality { font-family: var(--serif); font-size: 15px; letter-spacing: 0.35em; font-weight: 600; color: #3a3a33; }
+.ring { width: 26px; height: 26px; border: 2px solid var(--ink); border-radius: 50%; pointer-events: none; }
+.ring-quiz, .ring-focus { border-color: var(--drop); box-shadow: 0 0 0 3px rgba(255, 255, 255, .75); }
+@media (prefers-reduced-motion: no-preference) {
+  .ring-quiz, .ring-focus { animation: ring 1.8s ease-out 2; }
+  @keyframes ring { 0% { transform: scale(.6); opacity: .3; } 40% { opacity: 1; } 100% { transform: scale(1.25); opacity: 1; } }
+}
+
+/* 通知・ダイアログ */
+.notice { position: fixed; top: var(--s3); left: 50%; transform: translateX(-50%); z-index: 50; background: var(--paper-2); border: 1px solid var(--warm); padding: var(--s2) var(--s3); font-size: 0.82rem; max-width: min(520px, 90vw); }
+.notice p { margin: 0; }
+dialog { max-width: min(640px, 92vw); border: 1px solid var(--ink); border-radius: var(--radius); background: var(--paper-2); color: var(--ink); padding: var(--s5); }
+dialog::backdrop { background: rgba(31, 38, 35, .35); }
+dialog h2 { font-family: var(--serif); margin-bottom: var(--s3); }
+dialog p { font-size: 0.9rem; }
+.about-sources { padding-left: 1.1em; font-size: 0.85rem; }
+.about-sources li { margin-bottom: var(--s2); }
+.about-sources span { color: var(--muted); font-size: 0.78rem; }
+.credits { position: fixed; z-index: 6; font-size: 0.75rem; display: flex; gap: var(--s3); align-items: center; }
+.credits button { font-size: 0.75rem; padding: 3px 8px; }
+
+/* MapLibre の部品を紙面に合わせる */
+.maplibregl-ctrl-group { border-radius: var(--radius) !important; box-shadow: none !important; border: 1px solid var(--rule); background: var(--paper-2) !important; }
+.maplibregl-ctrl-scale { background: rgba(248, 246, 240, .85); border-color: var(--ink); color: var(--ink); font-family: var(--sans); }
+.maplibregl-ctrl-attrib { background: rgba(248, 246, 240, .85) !important; font-size: 10px; }
+body.loading #map::after { content: "地図を準備しています…"; position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 0.9rem; }
+[hidden] { display: none !important; }
+
+/* 読み込み前は初期モードの節だけを表示 */
+body:not(.ready) section[data-mode] { display: none; }
+body[data-mode="explore"]:not(.ready) section[data-mode="explore"],
+body[data-mode="journey"]:not(.ready) section[data-mode="journey"],
+body[data-mode="quiz"]:not(.ready) section[data-mode="quiz"] { display: block; }
+body:not(.ready) .inspect, body:not(.ready) .legend-sec { display: none; }
+[tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+.quiz-prompt:focus, #journey-text:focus { outline: none; }

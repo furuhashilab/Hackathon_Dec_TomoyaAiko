@@ -1,0 +1,181 @@
+{
+  "note": "Journey の各章。camera は MapLibre の flyTo 引数、layers は表示状態、drop は雨粒を落とす地点、route は強調する区間。数値は data/processed の値と一致させること。",
+  "disclaimer": "雨粒の動きは説明のためのアニメーションです。経路は地形の傾きから推定したもので、流速・到達時間・地下水・人工水路は表していません。",
+  "chapters": [
+    {
+      "id": "rain",
+      "kicker": "01 雨が降る",
+      "title": "横瀬に降る雨",
+      "body": "横瀬町は秩父盆地の東の縁、武甲山のふもとにあります。気象庁のメッシュ平年値図では、町内のメッシュの年降水量は約7割が1,400〜1,600 mm、残りが1,600〜1,800 mmの階級です。まずは、この町に降った一滴を追いかけます。",
+      "camera": {
+        "center": [
+          139.112,
+          35.972
+        ],
+        "zoom": 11.6,
+        "pitch": 58,
+        "bearing": -25
+      },
+      "layers": {
+        "climate": "prec_13",
+        "catchment": false,
+        "route": null
+      },
+      "sources": [
+        "jma_atlas"
+      ]
+    },
+    {
+      "id": "slope",
+      "kicker": "02 斜面を下る",
+      "title": "武甲山の北斜面から",
+      "body": "武甲山（1,304 m）の北側に落ちた雨粒は、地表の最も急な下り方向へ進むとすると、約3.7 kmで横瀬川に入ります。地図をクリックすると、どこからでも雨粒を落とせます。",
+      "camera": {
+        "center": [
+          139.099,
+          35.9665
+        ],
+        "zoom": 12.7,
+        "pitch": 55,
+        "bearing": 190
+      },
+      "layers": {
+        "climate": null,
+        "catchment": true,
+        "route": "横瀬川"
+      },
+      "drop": [
+        139.0985,
+        35.956
+      ],
+      "sources": [
+        "gsi_dem"
+      ]
+    },
+    {
+      "id": "valley",
+      "kicker": "03 横瀬川",
+      "title": "流域は町境と一致しない",
+      "body": "標高データから推定した横瀬川の流域（荒川との合流点より上流）は約77 km²。横瀬町の面積49.3 km²より広く、秩父市の一部も含みます。雨の行き先を決めるのは行政の境界ではなく、尾根と谷です。",
+      "camera": {
+        "center": [
+          139.125,
+          36.0
+        ],
+        "zoom": 11.4,
+        "pitch": 50,
+        "bearing": -10
+      },
+      "layers": {
+        "climate": null,
+        "catchment": true,
+        "route": "横瀬川",
+        "admin": true
+      },
+      "sources": [
+        "gsi_dem",
+        "ksj_n03"
+      ]
+    },
+    {
+      "id": "confluence",
+      "kicker": "04 合流",
+      "title": "荒川へ",
+      "body": "横瀬川は秩父市の和銅黒谷駅に近いあたりで荒川に合流します（標高データによる推定位置）。芦ヶ久保付近から数えて約13 km。ここから先は荒川の旅です。",
+      "camera": {
+        "center": [
+          139.1,
+          36.044
+        ],
+        "zoom": 13.3,
+        "pitch": 60,
+        "bearing": 30
+      },
+      "layers": {
+        "climate": null,
+        "catchment": true,
+        "route": "荒川"
+      },
+      "focus": [
+        139.0998,
+        36.0442
+      ],
+      "sources": [
+        "gsi_dem",
+        "osm"
+      ]
+    },
+    {
+      "id": "mountains",
+      "kicker": "05 山地を抜ける",
+      "title": "長瀞から寄居へ",
+      "body": "荒川は長瀞の谷を北へ流れ、寄居のあたりで山地を抜けて関東平野に出ます。地図を傾けると、山が終わって平らな土地が始まる境目が見えてきます。",
+      "camera": {
+        "center": [
+          139.17,
+          36.11
+        ],
+        "zoom": 11.3,
+        "pitch": 62,
+        "bearing": -60
+      },
+      "layers": {
+        "climate": null,
+        "catchment": false,
+        "route": "荒川"
+      },
+      "sources": [
+        "gsi_dem",
+        "osm"
+      ]
+    },
+    {
+      "id": "sea",
+      "kicker": "06 海へ",
+      "title": "東京湾まで約136 km",
+      "body": "平野に出た荒川は南東へ流れ、東京湾に注ぎます。芦ヶ久保付近から河口までの川の道のりは、この地図の線で約136 km。下流部の荒川は、洪水を防ぐために造られた放水路です。",
+      "camera": {
+        "center": [
+          139.55,
+          35.88
+        ],
+        "zoom": 9.1,
+        "pitch": 35,
+        "bearing": -20
+      },
+      "layers": {
+        "climate": null,
+        "catchment": false,
+        "route": "all"
+      },
+      "sources": [
+        "osm",
+        "arakawa_karyu"
+      ],
+      "fit": "route"
+    },
+    {
+      "id": "season",
+      "kicker": "07 季節",
+      "title": "いつ、どれだけ降るのか",
+      "body": "横瀬駅付近のメッシュでは、月降水量の階級は12〜2月が0〜50 mm、9月が250〜300 mmで最大です。同じ町でも、季節によって川へ向かう水の量は大きく変わります。「探索」で月を切り替えて確かめてみてください。",
+      "camera": {
+        "center": [
+          139.112,
+          35.985
+        ],
+        "zoom": 11.2,
+        "pitch": 40,
+        "bearing": 0
+      },
+      "layers": {
+        "climate": "prec_09",
+        "catchment": false,
+        "route": null
+      },
+      "sources": [
+        "jma_atlas"
+      ]
+    }
+  ]
+}

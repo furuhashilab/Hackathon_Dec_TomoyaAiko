@@ -1,0 +1,25 @@
+YOKOZE — 雨のゆくえ / Journey of a Raindrop
+
+Copyright (c) 2026 YOKOZE — 雨のゆくえ contributors
+
+このリポジトリのコード・文章・加工データは、下記の例外を除き
+Creative Commons Attribution 4.0 International (CC BY 4.0) で提供します。
+https://creativecommons.org/licenses/by/4.0/legalcode.ja
+
+Except where noted below, the code, text and processed data in this
+repository are licensed under CC BY 4.0.
+
+例外 / Exceptions
+-----------------
+1. data/processed/vector/river_route.geojson の荒川区間、および
+   data/raw/osm/ は OpenStreetMap のデータを含み、
+   Open Database License (ODbL) 1.0 に従います。
+   © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+
+2. data/raw/ のその他の原データは各提供者の利用規約に従います
+   （気象庁ホームページ利用規約、国土地理院コンテンツ利用規約、
+   国土数値情報 CC BY 4.0）。詳細は DATA_SOURCES.md。
+
+3. vendor/ の第三者ライブラリはそれぞれのライセンスに従います。
+   - MapLibre GL JS 5.24.2 — BSD-3-Clause (vendor/LICENSE-maplibre-gl.txt)
+   - pmtiles 4.5.0 — BSD-3-Clause (package.json の license 欄; https://github.com/protomaps/PMTiles)
