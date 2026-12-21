@@ -23,6 +23,10 @@
 | 出典ダイアログ | 8 件 |
 | コンソールエラー | 0 |
 
+## 公開サイト（GitHub Pages）での再テスト — 68 / 68 合格
+
+2026-12-22 に https://mapbytomoya.github.io/yokoze-raindrop/ に対して同じテストを実行（`node tests/e2e.mjs <URL>`、結果: [docs/test-results-pages.json](docs/test-results-pages.json)）。UI 操作可能まで 0.9〜1.8 s、地図タイル読み込み完了 2.7〜3.7 s（自宅等の固定回線、ヘッドレス Chromium）。PMTiles の HTTP Range 要求が 206 を返すことも確認。
+
 その他: `npm run check-links`（出典・ドキュメント内 13 URL）すべて HTTP 200。
 
 ## 目視確認
@@ -38,7 +42,7 @@
 
 - **実ユーザーによる評価は行っていない。** デザイン比較は制作者による評価（[DESIGN_DECISIONS.md](DESIGN_DECISIONS.md)）。
 - 実機の iPhone / Android、Safari、Firefox では未確認。スマホはビューポートのエミュレーションのみ。
-- 読み込み時間はローカルサーバでの値。GitHub Pages 上・モバイル回線での速度は未計測。
+- モバイル回線での読み込み速度は未計測。
 - スクリーンリーダーでの読み上げ、キーボードのみでの全操作は未検証（ボタン・スライダーはネイティブ要素を使用し、フォーカス表示あり）。
 - 色覚多様性への配慮は配色設計（明度単調・赤緑を使わない）による。シミュレータでの検証は未実施。
 
