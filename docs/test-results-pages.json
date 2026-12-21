@@ -1,19 +1,19 @@
 {
- "date": "2026-12-21T16:33:16.491Z",
- "base": "https://mapbytomoya.github.io/yokoze-raindrop/",
+ "date": "2026-12-21T16:40:31.958Z",
+ "base": "https://furuhashilab.github.io/Hackathon_Dec_TomoyaAiko/",
  "failed": 0,
  "results": [
   {
    "ctx": "index.html@pc",
    "name": "UI ready (ms)",
    "ok": true,
-   "detail": "1798"
+   "detail": "3929"
   },
   {
    "ctx": "index.html@pc",
    "name": "map tiles loaded (ms)",
    "ok": true,
-   "detail": "3676"
+   "detail": "7285"
   },
   {
    "ctx": "index.html@pc",
@@ -109,13 +109,13 @@
    "ctx": "index.html@sp",
    "name": "UI ready (ms)",
    "ok": true,
-   "detail": "1672"
+   "detail": "1687"
   },
   {
    "ctx": "index.html@sp",
    "name": "map tiles loaded (ms)",
    "ok": true,
-   "detail": "2749"
+   "detail": "2768"
   },
   {
    "ctx": "index.html@sp",
@@ -211,13 +211,13 @@
    "ctx": "variants/a.html@pc",
    "name": "UI ready (ms)",
    "ok": true,
-   "detail": "933"
+   "detail": "946"
   },
   {
    "ctx": "variants/a.html@pc",
    "name": "map tiles loaded (ms)",
    "ok": true,
-   "detail": "2685"
+   "detail": "2709"
   },
   {
    "ctx": "variants/a.html@pc",
@@ -313,13 +313,13 @@
    "ctx": "variants/b.html@pc",
    "name": "UI ready (ms)",
    "ok": true,
-   "detail": "910"
+   "detail": "939"
   },
   {
    "ctx": "variants/b.html@pc",
    "name": "map tiles loaded (ms)",
    "ok": true,
-   "detail": "2905"
+   "detail": "3388"
   },
   {
    "ctx": "variants/b.html@pc",

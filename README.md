@@ -1,6 +1,6 @@
 # YOKOZE — 雨のゆくえ / Journey of a Raindrop
 
-公開サイト: https://mapbytomoya.github.io/yokoze-raindrop/ （デザイン比較: [compare.html](https://mapbytomoya.github.io/yokoze-raindrop/compare.html)）
+公開サイト: https://furuhashilab.github.io/Hackathon_Dec_TomoyaAiko/ （デザイン比較: [compare.html](https://furuhashilab.github.io/Hackathon_Dec_TomoyaAiko/compare.html)）
 
 埼玉県秩父郡横瀬町に降った一滴の雨を起点に、気候・地形・流域のつながりを3D地図で探るデジタル地図帳です。
 古橋研究室 2026年12月 YOKOZE Atlas ハッカソン（MORIGAWA 流域）の成果物です。
