@@ -83,6 +83,7 @@ PYTHON=.venv/bin/python sh scripts/build_all.sh
 ## ドキュメント
 
 - [DATA_FILES.md](DATA_FILES.md) — どのファイルに何が入っているか（早見表）
+- [docs/data-cheatsheet.md](docs/data-cheatsheet.md) — データの名前・拡張子・項目の意味（カンペ）
 - [DATA_FLOW.md](DATA_FLOW.md) — どのデータをどう加工してどこで使っているか（図つき）
 - [DATA_SOURCES.md](DATA_SOURCES.md) — 出典・ライセンス・加工方法・精度検証
 - [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md) — A/B 比較と最終デザインの理由

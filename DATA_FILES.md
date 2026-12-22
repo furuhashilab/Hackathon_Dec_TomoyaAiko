@@ -1,6 +1,6 @@
 # DATA_FILES — どのファイルに何が入っているか（早見表）
 
-リンクは GitHub 上のファイルに飛びます。流れの説明は [DATA_FLOW.md](DATA_FLOW.md)、出典と検証は [DATA_SOURCES.md](DATA_SOURCES.md)。
+リンクは GitHub 上のファイルに飛びます。流れの説明は [DATA_FLOW.md](DATA_FLOW.md)、出典と検証は [DATA_SOURCES.md](DATA_SOURCES.md)、名前・拡張子の意味は [docs/data-cheatsheet.md](docs/data-cheatsheet.md)。
 
 ## すぐ探す用
 
